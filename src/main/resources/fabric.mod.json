@@ -5,7 +5,7 @@
 	"name": "AQPie-Mod",
 	"description": "This mod adds a new food called AQPie to Minecraft",
 	"authors": [
-		"Me!"
+		"MADE BY AQDELOX!"
 	],
 	"contact": {
 		"homepage": "https://github.com/AQDelox/AQPie-Mod-MADE-BY-AQDELOX",
@@ -33,8 +33,8 @@
 		}
 	],
 	"depends": {
-		"fabricloader": ">=0.19.5",
-		"minecraft": "~26.3",
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
